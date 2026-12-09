@@ -1,0 +1,8 @@
+{
+  "appId": "com.vassist.app",
+  "appName": "V-Assist",
+  "webDir": "dist",
+  "loggingBehavior": "none",
+  "backgroundColor": "#0b0d10",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}

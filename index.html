@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>V-Assist</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <main>
+    <section class="view" aria-hidden="true">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <p id="latency"></p>
+    </section>
+    <p id="caption" aria-hidden="true">Starting</p>
+    <div class="row">
+      <button id="describe">Describe</button>
+      <button id="guide" aria-pressed="false">Guide me</button>
+      <button id="alerts" aria-pressed="true">Alerts on</button>
+    </div>
+    <button id="ask">Ask</button>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

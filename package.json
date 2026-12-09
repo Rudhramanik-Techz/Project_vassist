@@ -1,0 +1,24 @@
+{
+  "name": "v-assist",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test",
+    "sync": "vite build && cap sync android",
+    "phone": "node scripts/android.js install",
+    "apk": "node scripts/android.js apk"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^6.1.0",
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/haptics": "^7.0.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "vite": "^7.3.8"
+  }
+}

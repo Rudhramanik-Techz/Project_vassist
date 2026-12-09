@@ -1,0 +1,33 @@
+:root { --ink: #0b0d10; --panel: #1d2228; --text: #fff; --signal: #ffd60a; --danger: #ff5a4f; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body {
+  background: var(--ink); color: var(--text);
+  font: 600 1.125rem/1.35 system-ui, sans-serif;
+  overflow: hidden; user-select: none; -webkit-user-select: none;
+}
+main {
+  height: 100%; display: grid; gap: 10px;
+  grid-template-rows: minmax(0, 1fr) auto auto 30%;
+  padding: max(10px, env(safe-area-inset-top)) 10px max(10px, env(safe-area-inset-bottom));
+}
+.view { position: relative; overflow: hidden; border-radius: 14px; background: #000; }
+.view video, .view canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#latency {
+  position: absolute; left: 8px; bottom: 8px; padding: 3px 8px; border-radius: 6px;
+  background: rgb(0 0 0 / .7); font-size: .8rem; font-variant-numeric: tabular-nums;
+}
+#latency:empty { display: none; }
+#caption { min-height: 4.05em; max-height: 4.05em; overflow: hidden; padding: 0 4px; }
+.row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+button {
+  font: inherit; color: var(--text); background: var(--panel);
+  border: 3px solid transparent; border-radius: 14px; min-height: 76px; padding: 6px;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+button:active { opacity: .8; }
+button:focus-visible { outline: 4px solid #fff; outline-offset: -8px; }
+button[aria-pressed="true"] { border-color: var(--signal); }
+#ask { background: var(--signal); color: #000; font-size: 2.25rem; }
+#ask.listening { background: var(--danger); }
+#ask:disabled { background: var(--panel); color: var(--text); }
